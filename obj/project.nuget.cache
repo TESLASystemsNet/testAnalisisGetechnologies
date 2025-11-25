@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "FbDqHyCQhFB/4Rv+zD/7TAZ/m++nwh/ReKq6mKLvp8w+HznO/i2prWeqjPvxePprpGk/9KlYcd01d6xYmmyJmg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Fidel\\Documents\\EXCALIBUR\\getechnologies\\Test2\\MonitorUpdaterProject.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Fidel\\.nuget\\packages\\log4net\\2.0.17\\log4net.2.0.17.nupkg.sha512",
+    "C:\\Users\\Fidel\\.nuget\\packages\\microsoft.netcore.platforms\\2.0.0\\microsoft.netcore.platforms.2.0.0.nupkg.sha512",
+    "C:\\Users\\Fidel\\.nuget\\packages\\microsoft.web.xdt\\3.1.0\\microsoft.web.xdt.3.1.0.nupkg.sha512",
+    "C:\\Users\\Fidel\\.nuget\\packages\\system.configuration.configurationmanager\\4.5.0\\system.configuration.configurationmanager.4.5.0.nupkg.sha512",
+    "C:\\Users\\Fidel\\.nuget\\packages\\system.security.accesscontrol\\4.5.0\\system.security.accesscontrol.4.5.0.nupkg.sha512",
+    "C:\\Users\\Fidel\\.nuget\\packages\\system.security.cryptography.protecteddata\\4.5.0\\system.security.cryptography.protecteddata.4.5.0.nupkg.sha512",
+    "C:\\Users\\Fidel\\.nuget\\packages\\system.security.permissions\\4.5.0\\system.security.permissions.4.5.0.nupkg.sha512",
+    "C:\\Users\\Fidel\\.nuget\\packages\\system.security.principal.windows\\4.5.0\\system.security.principal.windows.4.5.0.nupkg.sha512"
+  ],
+  "logs": []
+}
